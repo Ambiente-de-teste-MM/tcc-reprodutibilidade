@@ -7,7 +7,7 @@ project:
     - assets/visuais/**
 
 website:
-  title: "Determinantes Econômicas da Emissão de GEE"
+  title: "Fatores Econômicos e Emissões de GEE — Mercosul"
   page-navigation: true
   search:
     location: navbar
