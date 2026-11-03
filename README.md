@@ -1,6 +1,6 @@
 # TCC — Reprodutibilidade e Guia de Execução
 
-Repositório público da análise empírica do TCC **Determinantes Econômicas da Emissão de Gases de Efeito Estufa: Análise dos Membros Ativos do Mercosul**.
+Repositório público da análise empírica do TCC **RELAÇÕES ENTRE FATORES ECONÔMICOS E EMISSÕES DE GASES DE EFEITO ESTUFA EM PAÍSES DO MERCOSUL**.
 
 Esta distribuição reúne o site Quarto/webR, o Guia de Execução e Reprodutibilidade e o pacote público para reprodução local em R.
 

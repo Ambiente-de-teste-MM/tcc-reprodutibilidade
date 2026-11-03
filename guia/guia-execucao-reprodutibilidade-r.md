@@ -8,7 +8,7 @@ Normalization: removed Google Docs export escaping only.
 
 # Guia de Execução e Reprodutibilidade em R
 
-**Trabalho:** *DETERMINANTES ECONÔMICAS DA EMISSÃO DE GASES DO EFEITO ESTUFA: ANÁLISE DOS MEMBROS ATIVOS DO MERCOSUL*    
+**Trabalho:** *RELAÇÕES ENTRE FATORES ECONÔMICOS E EMISSÕES DE GASES DE EFEITO ESTUFA EM PAÍSES DO MERCOSUL*    
 **Autor:** MATHEUS MOSER    
 **Curso / Instituição:** Curso de Ciências Econômicas / Universidade Regional de Blumenau
 
@@ -537,7 +537,7 @@ A Figura 1 é um exemplo desse uso: a versão congelada a partir da execução d
 | Elemento | Informação |  
 | :---- | :---- |  
 | Autor | `[preencher a partir da identificação oficial do TCC]` |  
-| Título | *Pacote de Reprodutibilidade em R — Determinantes Econômicas da Emissão de Gases de Efeito Estufa: Análise dos Membros Ativos do Mercosul* |  
+| Título | *Pacote de Reprodutibilidade em R — RELAÇÕES ENTRE FATORES ECONÔMICOS E EMISSÕES DE GASES DE EFEITO ESTUFA EM PAÍSES DO MERCOSUL* |  
 | Versão | `[preencher na publicação]` |  
 | Repositório | `[preencher na publicação]` |  
 | DOI / identificador persistente | `[preencher se atribuído]` |
